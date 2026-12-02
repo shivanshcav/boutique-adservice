@@ -1,3 +1,5 @@
+> Extracted from [GoogleCloudPlatform/microservices-demo](https://github.com/GoogleCloudPlatform/microservices-demo) ("Online Boutique"), licensed under Apache License 2.0. See LICENSE for the full text.
+
 # Ad Service
 
 The Ad service provides advertisement based on context keys. If no context keys are provided then it returns random ads.
